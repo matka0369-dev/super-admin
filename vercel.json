@@ -2,6 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "crons": [{ "path": "/api/keepalive", "schedule": "17 3 * * *" }],
   "rewrites": [
     { "source": "/api/core/:path*", "destination": "https://predictsim-core-service.onrender.com/:path*" },
     { "source": "/api/prediction/:path*", "destination": "https://predictsim-prediction-service.onrender.com/:path*" },
